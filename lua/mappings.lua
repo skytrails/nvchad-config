@@ -152,7 +152,7 @@ map("n", "gn", function()
   tabufline.next()
 end, { desc = "Buffer go to next" })
 
-map("n", "gP", function()
+map("n", "gp", function()
   tabufline.prev()
 end, { desc = "Buffer go to prev" })
 
